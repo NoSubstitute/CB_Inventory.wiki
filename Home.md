@@ -19,7 +19,7 @@ Now, this is not as fancy as _GAT+_, _Gopher for Chrome_, _BetterCloud_ or _Flee
 
 **GAM/GAMADV-XTD3** can, of course, do all this, but it requires a steady hand.
 
-This little thing works great with copy/paste, and a simple menu with three options, _export_, _update _and most recently I added a feature to _find _where most recent user belongs. That data can be used to move devices there, if you want.
+This little thing works great with copy/paste, and a simple menu with three options, _export_, _update_ and most recently I added a feature to _find_ where most recent user belongs. That data can be used to move devices there, if you want.
 
 ### Link to copyable CB_Inventory.
 
