@@ -23,7 +23,7 @@ This little thing works great with copy/paste, and a simple menu with three opti
 
 ### Link to copyable CB_Inventory.
 
-[https://docs.google.com/spreadsheets/d/13LY-vPYSpr-hSTy7fIzg9Y7nASiGbNzqegaaVaaYd3s/copy](https://docs.google.com/spreadsheets/d/13LY-vPYSpr-hSTy7fIzg9Y7nASiGbNzqegaaVaaYd3s/copy)
+[CB_Inventory template](https://docs.google.com/spreadsheets/d/13LY-vPYSpr-hSTy7fIzg9Y7nASiGbNzqegaaVaaYd3s/copy)
 
 Click the link with your Chromebook admin (often superadmin) account.
 
