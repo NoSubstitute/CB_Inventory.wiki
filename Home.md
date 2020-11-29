@@ -37,6 +37,10 @@ The script will run and try to download all your CBs' data to the sheet called _
 
 If you wish to update any devices' data, copy necessary data to the sheet _UpdateCBs_.
 
+If you want to enable or disable devices that too can be done in _UpdateCBs_.
+
+The sheet _DeprovisionCBs_ is for deprovisioning, of course.
+
 All headers have small comments on what you can do and shouldn't.
 
 If you don't want to create a Sheet copy, the scripts are also available here in this repo.
