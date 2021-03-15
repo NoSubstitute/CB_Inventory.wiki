@@ -37,7 +37,7 @@ If you want to enable or disable devices that too can be done in _UpdateCBs_.
 
 The sheet _DeprovisionCBs_ is for deprovisioning, of course.
 
-If you copy serial numbers and most recent user info into the _Dislocated_ sheet (_Serial Number_ and _User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Location_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
+If you copy serial numbers and most recent user info into the _Dislocated_ sheet (_Serial Number_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
 
 All headers have small comments on what you can do and shouldn't.
 
