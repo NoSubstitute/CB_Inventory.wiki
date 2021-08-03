@@ -25,20 +25,25 @@ Click the link with your Chromebook admin (often superadmin) account.
 
 Remove _Copy of_ and _- Template_ from name of spreadsheet.
 
+### Export device data
 Try to run _CB Inventory / Export CBs_. It should ask for authorisation.
 
 Allow access to your superadmin/CB Admin account. Else nothing will work.
 
 The script will run and try to download all your CBs' data to the sheet called _Devices_.
 
+### Update device data
 If you wish to update any devices' data, copy necessary data to the sheet _UpdateCBs_.
 
 If you want to enable or disable devices that too can be done in _UpdateCBs_.
 
+### Deprovision devices
 The sheet _DeprovisionCBs_ is for deprovisioning, of course.
 
+### Move devices to the OU where the user is
 If you copy serial numbers and most recent user info into the _Dislocated_ sheet (_Serial Number_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
 
+### Miscellaneous
 All headers have small comments on what you can do and shouldn't.
 
 If you don't want to create a Sheet copy, the scripts are also available here in this repo.
