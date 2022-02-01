@@ -1,21 +1,21 @@
 # CB_Inventory
-A Google Apps Script using Google Sheets to manage Chrome devices in a G Suite domain.
+A Google Apps Script using Google Sheets to manage Chrome devices in a Google Workspace domain.
 
 It grabs a lot of relevant data into a sheet and displays it in various ways.
 
-You can also update/relocate/disable/enable/deprovision devices of your choice.
+You can also update/relocate/disable/enable/deprovision/clear/powerwash devices of your choice.
 
 I definitely recommend you read the contents of the scripts before running any functions. If for nothing else at least so you know it looks like it'll only do what I say. Click _Tools /Script editor_ in the Sheets menu to open it to read.
 
 _**The scripts can't do anything at all until you authorise them.**_
 
-I've run the export from a domain with 34 300 devices, without getting a time-out. It did take a while, but it kept going till it was done.
+I've run the export from a domain with 34 300 devices without getting a time-out. It did take a while, but it kept going till it was done.
 
 Now, this is not as fancy as _GAT+_, _Gopher for Chrome_, _BetterCloud_ or _Fleet_ or other such professional tools, but it has two advantages. It's free, and, for a lot of people, easier than doing the management with GAM.
 
 **GAM/GAMADV-XTD3** can, of course, do all this, but it requires a steady hand.
 
-This little thing works great with copy/paste, and a simple menu with a handful options, _export_, _update_, _enable_, _disable_, _deprovision_ and some time ago I added a feature to _find_ where the most recent user belongs. That data can easily be used to _relocate_ devices there, if you want.
+This little thing works great with copy/paste, and a simple menu with a handful options, _export_, _update_, _enable_, _disable_, _deprovision_, _clear user profiles_, _powerwash/wipe devices_, and some time ago I added a feature to _find_ which OU the most recent user resides in. That data can easily be used to _relocate_ devices there, if you want.
 
 ### Link to copyable CB_Inventory.
 
