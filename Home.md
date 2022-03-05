@@ -9,6 +9,8 @@ I definitely recommend you read the contents of the scripts before running any f
 
 _**The scripts can't do anything at all until you authorise them.**_
 
+And unless you have the proper admin rights you can't read or update any information. This also means that CB_Inventory can be used by delegated limited admins, who are restricted to only their own subsection of your organisation's OUs.
+
 I've run the export from a domain with 34 300 devices without getting a time-out. It did take a while, but it kept going till it was done.
 
 Now, this is not as fancy as _GAT+_, _Gopher for Chrome_, _BetterCloud_ or _Fleet_ or other such professional tools, but it has two advantages. It's free, and, for a lot of people, easier than doing the management with GAM.
