@@ -30,7 +30,7 @@ Remove _Copy of_ and _- Template_ from name of spreadsheet.
 ### Export device data
 Try to run _CB Inventory / Export CBs_. It should ask for authorisation.
 
-Allow access to your superadmin/CB Admin account. Else nothing will work.
+Allow access to your superadmin (or a delegated admin account with necessary access). Else nothing will work.
 
 The script will run and try to download all your CBs' data to the sheet called _Devices_.
 
@@ -46,6 +46,11 @@ Add the serial numbers of devices you wish to deprovision, and for each device, 
 
 ### Move devices to the OU where the user is
 If you copy serial numbers and most recent user info into the _Dislocated_ sheet (_Serial Number_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
+
+### Delegated admin account
+You can let delegated admins manage devices in a subsection of the organisation's OUs. You will need to create a custom admin role with the following admin rights.<br>
+Services: Manage Chrome OS Devices<br>
+Admin API Privileges: Read Users
 
 ### Miscellaneous
 All headers have small comments on what you can do and shouldn't.
