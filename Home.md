@@ -11,7 +11,7 @@ _**The scripts can't do anything at all until you authorise them.**_
 
 And unless you have the proper admin rights you can't read or update any information. This also means that CB_Inventory can be used by delegated limited admins, who are restricted to only their own subsection of your organisation's OUs.
 
-I've run the export from a domain with 34 300 devices without getting a time-out. It did take a while, but it kept going till it was done.
+I've run the export from a domain with 60 769 devices without getting a time-out. It did take a while, but it kept going till it was done.
 
 Now, this is not as fancy as _GAT+_, _Gopher for Chrome_, _BetterCloud_ or _Fleet_ or other such professional tools, but it has two advantages. It's free, and, for a lot of people, easier than doing the management with GAM.
 
@@ -21,18 +21,20 @@ This little thing works great with copy/paste, and a simple menu with a handful 
 
 ### Link to copyable CB_Inventory.
 
-[CB_Inventory template](https://docs.google.com/spreadsheets/d/1IuVHMwsPDPjVk-1flzhft-q3SifPFHJSPEq4182CVTM/copy)
+[CB_Inventory template](https://docs.google.com/spreadsheets/d/1fMRWLtRx5cBug9hdVYAORdhiEN0liL4a2tvTPsC1yl4/copy)
 
 Click the link with your Chromebook admin (often superadmin) account.
 
 Remove _Copy of_ and _- Template_ from name of spreadsheet.
 
 ### Export device data
-Try to run _CB Inventory / Export CBs_. It should ask for authorisation.
+Try to run _CB Inventory / Start_. It should ask for authorisation.
 
-Allow access to your superadmin (or a delegated admin account with necessary access). Else nothing will work.
+Allow access with your superadmin account (or a delegated admin account with necessary access). Else nothing will work.
 
-The script will run and try to download all your CBs' data to the sheet called _Devices_.
+The script will open a sidebar, where you can click _Export Devices_ to download all your CBs' data to the sheet called _Devices_.
+
+Do note that the column _Device ID_ is new, and necessary, as all device management is done with _Device ID_ instead of _serial number_.
 
 ### Update device data
 If you wish to update any devices' data, copy necessary data to the sheet _UpdateCBs_.
@@ -42,10 +44,10 @@ If you want to enable or disable devices that too can be done in _UpdateCBs_.
 ### Deprovision devices
 The sheet _DeprovisionCBs_ is for deprovisioning, of course.
 
-Add the serial numbers of devices you wish to deprovision, and for each device, select which type of deprovision. Then run the _Deprovision_ command in the menu.
+Add the devices you wish to deprovision, and for each device, select which type of deprovision. Then run the _Deprovision_ command in the menu.
 
 ### Move devices to the OU where the user is
-If you copy serial numbers and most recent user info into the _Dislocated_ sheet (_Serial Number_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
+If you copy devices and most recent user info into the _Dislocated_ sheet (_Device ID_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
 
 ### Delegated admin account
 You can let delegated admins manage devices in a subsection of the organisation's OUs. You will need to create a custom admin role with the following admin rights.<br>
