@@ -1,3 +1,5 @@
+2025-12-19: Here's [the story of the development of this refactored version](https://www.linkedin.com/pulse/ai-sharpened-version-cbinventory-published-open-source-kim-nilsson-dartf).
+
 2025-12-18.15: Further restricted OAuth scopes: Limiting spreadsheet access to "currentonly" (only the active file) and maintaining "admin.directory.user.readonly".
 
 2025-12-18.14: Restricted "admin.directory.user" OAuth scope to "readonly" as the application only reads user data to locate organizational units.
