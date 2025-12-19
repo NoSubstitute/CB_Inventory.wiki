@@ -70,3 +70,26 @@ Then click the button for
 Admin Directory API
 
 Ok and save.
+
+### Security info
+CB_Inventory needs you to authorise some admin / API access to work. If you don't, it will simply not work. I have made sure to only request access that is necessary. So some are read-only, because that's all that CB_Inventory needs. Others are full access, for the same reason.
+
+Here are images of the requests you can expect, and need to allow.
+
+<img width="551" height="206" alt="CB_Inventory_2" src="https://github.com/user-attachments/assets/52d32fac-a22d-4722-8e8b-f5010dc87671" />
+
+***
+
+<img width="591" height="433" alt="CB_Inventory_3" src="https://github.com/user-attachments/assets/eab59215-b56f-4323-b5e8-55525a0b0e86" />
+
+***
+
+<img width="573" height="716" alt="CB_Inventory_4" src="https://github.com/user-attachments/assets/a3d47a5a-2cd1-41a7-85de-c0e00eceaa6c" />
+
+***
+
+<img width="588" height="1458" alt="CB_Inventory_5" src="https://github.com/user-attachments/assets/cab7a096-3a58-4f7d-8db8-abf230bfd9da" />
+
+***
+
+<img width="593" height="1446" alt="CB_Inventory_6" src="https://github.com/user-attachments/assets/91d27231-3a57-4db8-be0a-59e5c863988d" />
