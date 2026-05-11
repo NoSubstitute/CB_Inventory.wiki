@@ -46,6 +46,8 @@ The sheet _DeprovisionCBs_ is for deprovisioning, of course.
 
 Add the devices you wish to deprovision, and for each device, select which type of deprovision. Then run the _Deprovision_ command in the menu.
 
+_On the Deprovision sheet, you are able to also deprovision devices based on serial numbers_.
+
 ### Move devices to the OU where the user is
 If you copy devices and most recent user info into the _Dislocated_ sheet (_Device ID_ and _Most Recent User_ columns) and run the _Find users_... function it will list where those most recent users belong into the _Org Unit Path_ column of the _Located_ sheet, and then you can bring that info over to _UpdateCBs_ and move your devices there.
 
