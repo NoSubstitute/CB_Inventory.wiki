@@ -76,7 +76,7 @@ Ok and save.
 ### Security info
 CB_Inventory needs you to authorise some admin / API access to work. If you don't, it will simply not work. I have made sure to only request access that is necessary. So some are read-only, because that's all that CB_Inventory needs. Others are full access, for the same reason.
 
-Here are images of the requests you can expect, and need to allow.
+Here are images of the requests you can expect, and need to allow. Some images could be outdated, as CB_Inventory can do more things now.
 
 <img width="551" height="206" alt="CB_Inventory_2" src="https://github.com/user-attachments/assets/52d32fac-a22d-4722-8e8b-f5010dc87671" />
 
